@@ -1,0 +1,1 @@
+Header files for the Smart Railway Platform Clock and Announcement Controller project. Contains module declarations, hardware interface definitions, peripheral configurations, RTC, LCD, keypad, GPIO and train management function prototypes.
